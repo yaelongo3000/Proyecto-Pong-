@@ -1,5 +1,5 @@
 # Juego de Pingpong retro
-##### Yael Uriel Iñiguez Domínguez - 2233522926
+##### Yael Uriel Iñiguez Domínguez - 223522926
 ##### Proyecto final (Explicación)
 
 ------------
